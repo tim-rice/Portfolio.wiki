@@ -12,3 +12,4 @@ First, let me share a brief bio with you.
 
 ## # LINKEDIN
 https://www.linkedin.com/in/timmrice
+![timrice_banner](https://github.com/user-attachments/assets/497bc9f7-94b6-4d64-8134-d1929ce899eb)
