@@ -3,13 +3,13 @@
 ### This is my wiki, where I will document a portfolio of my projects past and present.
 
 ## # CODING PROJECTS
-https://github.com/tim-rice/IntraCycles
-https://github.com/tim-rice/QUANTJAZZ-OSI
-https://github.com/tim-rice/profit-waves
-https://github.com/tim-rice/ADVANCED-MARKET-TREND
-https://github.com/tim-rice/MAA
-https://github.com/tim-rice/ML-SuperTrend
-https://github.com/tim-rice/crystalball
+* https://github.com/tim-rice/IntraCycles<br>
+* https://github.com/tim-rice/QUANTJAZZ-OSI<br>
+* https://github.com/tim-rice/profit-waves<br>
+* https://github.com/tim-rice/ADVANCED-MARKET-TREND<br>
+* https://github.com/tim-rice/MAA<br>
+* https://github.com/tim-rice/ML-SuperTrend<br>
+* https://github.com/tim-rice/crystalball<br>
 
  
 <br>
