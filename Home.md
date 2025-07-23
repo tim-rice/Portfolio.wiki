@@ -2,17 +2,25 @@
 
 ### This is my wiki, where I will document a portfolio of my projects past and present.
 
-### First, let me share a brief bio with you. 
+## # CODING PROJECTS
+https://github.com/tim-rice/IntraCycles
+https://github.com/tim-rice/QUANTJAZZ-OSI
+https://github.com/tim-rice/profit-waves
+https://github.com/tim-rice/ADVANCED-MARKET-TREND
+https://github.com/tim-rice/MAA
+https://github.com/tim-rice/ML-SuperTrend
+https://github.com/tim-rice/crystalball
+
+ 
 <br>
 <br>
 
 ## # PROFESSIONAL RESUME
-![download](https://github.com/user-attachments/assets/7159126d-b4b9-4491-af58-009c5f014e4a)<br>
-**[Tim Rice - Product Management Leader.pdf](https://github.com/user-attachments/files/17426227/Tim.Rice.-.Product.Management.Leader.pdf)**
+![download](https://github.com/tim-rice/Portfolio/blob/main/resume_timothy_rice_VP_Product.pdf)<br>
+**[Tim Rice - Product Management Leader.pdf](https://github.com/tim-rice/Portfolio/blob/main/resume_timothy_rice_VP_Product.pdf)**
 
 <br>
 <br>
-
 
 ## # LINKEDIN
 https://www.linkedin.com/in/timmrice
